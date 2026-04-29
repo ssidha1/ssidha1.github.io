@@ -1,0 +1,91 @@
+<!--
+  File: index.html
+  Purpose: Home page for the PetPortal wireframe and entry point to registration/login.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Home</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="pages/registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="pages/login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="pages/dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pages/pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="pages/appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="pages/walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="pages/play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="pages/memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="pages/account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-section">
+        <div class="container hero">
+          <div>
+            <p class="kicker">Playful Care Planner</p>
+            <h1>Keep every tail-wagging moment organized in one simple portal.</h1>
+            <p>
+              Track vaccinations, grooming visits, walk routines, play dates, and photo memories without switching apps.
+              <!-- MOCK -->
+            </p>
+            <div class="button-row">
+              <a class="btn btn-primary" data-app-link="pages/registration.html" href="pages/registration.html">Create Account</a>
+              <a class="btn btn-secondary" data-app-link="pages/login.html" href="pages/login.html">Sign In</a>
+            </div>
+          </div>
+          <div class="panel">
+            <img src="assets/images/golden-retriever-simba.jpg" alt="Golden retriever Simba" style="width: 100%; border-radius: 12px; object-fit: cover; max-height: 360px;" />
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container grid grid-3">
+          <article class="card">
+            <h2>Vaccinations</h2>
+            <p>Get reminders before due dates and log each completed dose.</p>
+            <p class="help-text"><!-- MOCK --> Next due: Rabies Booster on May 14</p>
+          </article>
+          <article class="card">
+            <h2>Schedules</h2>
+            <p>Plan daily walks, grooming slots, and vet appointments in one timeline.</p>
+            <p class="help-text"><!-- MOCK --> Morning walk at 7:00 AM</p>
+          </article>
+          <article class="card">
+            <h2>Memories</h2>
+            <p>Save milestones and snapshots to build your pet's happy memory board.</p>
+            <p class="help-text"><!-- MOCK --> 24 photos uploaded this month</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="pages/login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="pages/registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="pages/dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+  </body>
+</html>

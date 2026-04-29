@@ -1,0 +1,75 @@
+<!--
+  File: pages/walk-schedule.html
+  Purpose: Walk planner wireframe page for daily routine tracking.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Walk Schedule</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="../index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="../index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="container grid grid-2">
+        <section class="panel">
+          <h1 class="page-title">Walk Schedule</h1>
+          <p class="page-subtitle">Plan recurring walks and mark daily completion.</p>
+          <ul class="timeline">
+            <li><strong>Monday</strong><p><!-- MOCK --> 7:00 AM - Riverside Loop</p></li>
+            <li><strong>Tuesday</strong><p><!-- MOCK --> 7:00 AM - Neighborhood Trail</p></li>
+            <li><strong>Wednesday</strong><p><!-- MOCK --> 6:30 PM - Park Social Walk</p></li>
+            <li><strong>Thursday</strong><p><!-- MOCK --> 7:00 AM - Riverside Loop</p></li>
+            <li><strong>Friday</strong><p><!-- MOCK --> 6:45 PM - Lake Path</p></li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h2>Today's Status</h2>
+          <p class="notice"><!-- MOCK --> Morning walk done. Evening walk pending.</p>
+          <div class="button-row">
+            <button class="btn btn-primary" type="button">Mark Walk Complete</button>
+            <button class="btn btn-secondary" type="button">Reschedule</button>
+          </div>
+          <p class="help-text"><!-- MOCK --> Interaction buttons are visual only in this wireframe.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/chatbot.js"></script>
+  </body>
+</html>

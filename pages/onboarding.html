@@ -1,0 +1,118 @@
+<!--
+  File: pages/onboarding.html
+  Purpose: First-time pet questionnaire after successful account registration.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Pet Onboarding</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="../index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="../index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="container">
+        <section class="panel">
+          <p class="kicker">New Applicant Flow</p>
+          <h1 class="page-title">Tell Us About Your Pet</h1>
+          <p class="page-subtitle">You are almost done. These answers customize your dashboard reminders.</p>
+          <form id="onboarding-form" class="form-grid">
+            <div>
+              <label for="pet-name">Pet Name</label>
+              <input id="pet-name" name="pet-name" type="text" required />
+            </div>
+            <div>
+              <label for="pet-type">Pet Type</label>
+              <select id="pet-type" name="pet-type" required>
+                <option value="">Select one...</option>
+                <option value="Dog">Dog</option>
+                <option value="Cat">Cat</option>
+                <option value="Rabbit">Rabbit</option>
+                <option value="Bird">Bird</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="pet-age">Approximate Age</label>
+              <input id="pet-age" name="pet-age" type="text" placeholder="e.g., 2 years" />
+            </div>
+            <div>
+              <label for="vaccination-status">Vaccination Status</label>
+              <select id="vaccination-status" name="vaccination-status">
+                <option value="Up to date">Up to date</option>
+                <option value="Needs review">Needs review</option>
+                <option value="Unknown">Unknown</option>
+              </select>
+            </div>
+            <div>
+              <label for="walk-time">Preferred Daily Walk Time</label>
+              <select id="walk-time" name="walk-time" required>
+                <option value="">Select time...</option>
+                <option value="6:00 AM">6:00 AM</option>
+                <option value="7:00 AM">7:00 AM</option>
+                <option value="8:00 AM">8:00 AM</option>
+                <option value="Evening">Evening</option>
+              </select>
+            </div>
+            <div>
+              <label for="temperament">Temperament</label>
+              <select id="temperament" name="temperament">
+                <option value="Calm">Calm</option>
+                <option value="Playful">Playful</option>
+                <option value="Shy">Shy</option>
+                <option value="High energy">High energy</option>
+              </select>
+            </div>
+            <div class="form-full">
+              <label for="pet-notes">Anything else we should know?</label>
+              <textarea id="pet-notes" name="pet-notes" placeholder="Allergies, favorite park, behavior notes..."></textarea>
+              <p class="help-text"><!-- MOCK --> Stored only in local browser storage.</p>
+            </div>
+            <div class="form-full button-row">
+              <button class="btn btn-primary" type="submit">Save Pet Details</button>
+              <a class="btn btn-secondary" data-app-link="pages/dashboard.html" href="dashboard.html">Skip for now</a>
+            </div>
+          </form>
+          <div id="onboarding-message" role="status" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/onboarding.js"></script>
+    <script src="../js/chatbot.js"></script>
+  </body>
+</html>

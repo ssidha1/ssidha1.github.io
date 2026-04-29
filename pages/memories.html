@@ -1,0 +1,78 @@
+<!--
+  File: pages/memories.html
+  Purpose: Memories gallery wireframe for pet pictures and milestones.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Memories</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="../index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="../index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="container">
+        <section class="panel">
+          <h1 class="page-title">Memories Gallery</h1>
+          <p class="page-subtitle">Capture milestones, favorite moments, and photo notes.</p>
+          <div class="grid grid-3">
+            <article class="card">
+              <p class="kicker"><!-- MOCK --> Jan 2026</p>
+              <h3><!-- MOCK --> First Beach Day</h3>
+              <p><!-- MOCK --> Splashed in waves for 20 minutes and loved it.</p>
+            </article>
+            <article class="card">
+              <p class="kicker"><!-- MOCK --> Feb 2026</p>
+              <h3><!-- MOCK --> Birthday Paw-ty</h3>
+              <p><!-- MOCK --> Homemade treats and park celebration.</p>
+            </article>
+            <article class="card">
+              <p class="kicker"><!-- MOCK --> Mar 2026</p>
+              <h3><!-- MOCK --> New Trick</h3>
+              <p><!-- MOCK --> Learned "roll over" after one week of practice.</p>
+            </article>
+          </div>
+          <div class="button-row" style="margin-top: 1rem;">
+            <button class="btn btn-accent" type="button">Add New Memory</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/chatbot.js"></script>
+  </body>
+</html>

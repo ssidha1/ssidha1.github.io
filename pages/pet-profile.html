@@ -1,0 +1,78 @@
+<!--
+  File: pages/pet-profile.html
+  Purpose: Pet profile wireframe page for health and behavior overview.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Pet Profile</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="../index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="../index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="container grid grid-2">
+        <section class="panel">
+          <h1 class="page-title"><span data-pet-name><!-- MOCK --> Buddy</span>'s Profile</h1>
+          <p class="page-subtitle">Basic info, preferences, and daily routine snapshot.</p>
+          <ul class="inline-list">
+            <li class="status status-ok"><!-- MOCK --> Vaccines mostly updated</li>
+            <li class="status status-warn"><!-- MOCK --> Allergy follow-up pending</li>
+          </ul>
+          <div class="card" style="margin-top: 1rem;">
+            <p><strong>Breed/Type:</strong> <!-- MOCK --> Golden Retriever</p>
+            <p><strong>Age:</strong> <!-- MOCK --> 2 years</p>
+            <p><strong>Favorite Activity:</strong> <!-- MOCK --> Ball catch at the park</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Health Notes</h2>
+          <p class="notice"><!-- MOCK --> Vet recommended adding omega supplement 3 times per week.</p>
+          <h3>Behavior Notes</h3>
+          <p><!-- MOCK --> Friendly with kids, shy around larger dogs, responds well to positive cues.</p>
+          <div class="button-row">
+            <button class="btn btn-secondary" type="button">Edit Profile</button>
+            <button class="btn btn-accent" type="button">Upload New Photo</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/chatbot.js"></script>
+  </body>
+</html>

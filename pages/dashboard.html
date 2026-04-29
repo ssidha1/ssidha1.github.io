@@ -1,0 +1,95 @@
+<!--
+  File: pages/dashboard.html
+  Purpose: Main authenticated dashboard summarizing upcoming pet activities.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Dashboard</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="../index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="../index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="container grid grid-2">
+        <section class="panel">
+          <p class="kicker">Welcome</p>
+          <h1 class="page-title">Hi <span data-user-name>Pet Parent</span></h1>
+          <p class="page-subtitle">Here is your quick glance for today.</p>
+          <div class="grid grid-3">
+            <div class="metric">
+              <span>Pet Name</span>
+              <span id="dash-pet-name" class="metric-value"><!-- MOCK --> Buddy</span>
+            </div>
+            <div class="metric">
+              <span>Pet Type</span>
+              <span id="dash-pet-type" class="metric-value"><!-- MOCK --> Dog</span>
+            </div>
+            <div class="metric">
+              <span>Walk Time</span>
+              <span id="dash-pet-walk" class="metric-value"><!-- MOCK --> 7:00 AM</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Upcoming Alerts</h2>
+          <ul class="timeline">
+            <li>
+              <strong>Vaccination Reminder</strong>
+              <p><!-- MOCK --> Distemper booster due in 12 days.</p>
+              <span class="status status-warn">Action Needed</span>
+            </li>
+            <li>
+              <strong>Grooming Session</strong>
+              <p><!-- MOCK --> Saturday at 11:30 AM with PawSpa.</p>
+              <span class="status status-ok">Booked</span>
+            </li>
+            <li>
+              <strong>Play Date</strong>
+              <p><!-- MOCK --> Sunday at Meadow Park, 4:00 PM.</p>
+              <span class="status status-ok">Confirmed</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/chatbot.js"></script>
+  </body>
+</html>

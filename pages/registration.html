@@ -1,0 +1,84 @@
+<!--
+  File: pages/registration.html
+  Purpose: Registration page for new users before pet onboarding.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Registration</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="../index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="../index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="container">
+        <section class="panel">
+          <h1 class="page-title">Create Your Account</h1>
+          <p class="page-subtitle">Start by creating a secure login, then we will ask a few questions about your pet.</p>
+          <form id="registration-form" class="form-grid">
+            <div>
+              <label for="full-name">Full Name</label>
+              <input id="full-name" name="full-name" type="text" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div>
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" minlength="6" required />
+              <p class="help-text">Use at least 6 characters for this demo.</p>
+            </div>
+            <div>
+              <label for="confirm-password">Confirm Password</label>
+              <input id="confirm-password" name="confirm-password" type="password" minlength="6" required />
+              <p class="help-text"><!-- MOCK --> No backend validation in this wireframe.</p>
+            </div>
+            <div class="form-full button-row">
+              <button class="btn btn-primary" type="submit">Create Account</button>
+              <a class="btn btn-secondary" data-app-link="pages/login.html" href="login.html">Already have an account?</a>
+            </div>
+          </form>
+          <div id="registration-message" role="status" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/registration.js"></script>
+    <script src="../js/chatbot.js"></script>
+  </body>
+</html>

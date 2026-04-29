@@ -1,0 +1,75 @@
+<!--
+  File: pages/login.html
+  Purpose: Login page for returning users.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPortal | Login</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/chatbot.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" data-app-link="index.html" href="../index.html">PetPortal</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+        <nav class="site-nav" aria-label="Main">
+          <a data-app-link="index.html" href="../index.html">Home</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+          <a data-app-link="pages/pet-profile.html" href="pet-profile.html">Pet Profile</a>
+          <a data-app-link="pages/appointments.html" href="appointments.html">Appointments</a>
+          <a data-app-link="pages/walk-schedule.html" href="walk-schedule.html">Walks</a>
+          <a data-app-link="pages/play-dates.html" href="play-dates.html">Play Dates</a>
+          <a data-app-link="pages/memories.html" href="memories.html">Memories</a>
+          <a data-app-link="pages/account.html" href="account.html">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-section">
+      <div class="container">
+        <section class="panel">
+          <h1 class="page-title">Sign In</h1>
+          <p class="page-subtitle">Welcome back. Access your pet planner dashboard.</p>
+          <form id="login-form" class="form-grid">
+            <div>
+              <label for="login-email">Email</label>
+              <input id="login-email" name="login-email" type="email" required />
+            </div>
+            <div>
+              <label for="login-password">Password</label>
+              <input id="login-password" name="login-password" type="password" required />
+            </div>
+            <div class="form-full button-row">
+              <button class="btn btn-primary" type="submit">Login</button>
+              <a class="btn btn-secondary" data-app-link="pages/registration.html" href="registration.html">Create New Account</a>
+            </div>
+          </form>
+          <p class="help-text"><!-- MOCK --> Demo credentials are whatever you register in this browser.</p>
+          <div id="login-message" role="status" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <small>PetPortal Demo <span data-year></span></small>
+        <div class="footer-links">
+          <a data-app-link="pages/login.html" href="login.html">Login</a>
+          <a data-app-link="pages/registration.html" href="registration.html">Register</a>
+          <a data-app-link="pages/dashboard.html" href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/login.js"></script>
+    <script src="../js/chatbot.js"></script>
+  </body>
+</html>
